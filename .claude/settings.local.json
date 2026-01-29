@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__context7__query-docs",
+      "Bash(npm create next-app@latest . --typescript --eslint --app --src-dir --import-alias \"@/*\" --no-tailwind --yes)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest add button card input dropdown-menu sheet --yes)"
+    ]
+  }
+}
